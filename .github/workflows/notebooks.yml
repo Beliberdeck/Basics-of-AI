@@ -1,0 +1,45 @@
+name: Проверка ноутбуков
+on:
+  push:
+    paths: ['Lab*/**', 'requirements.txt', '.github/workflows/notebooks.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  notebooks:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+          cache: pip
+      - run: python -m pip install -r requirements.txt
+      - name: Запустить решения
+        shell: bash
+        run: |
+          set -euo pipefail
+          for n in {1..9}; do
+            file="Solution.ipynb"
+            if [[ "$n" -ge 2 && "$n" -le 4 ]]; then file="Лабораторная_работа_${n}.ipynb"; fi
+            (cd "Lab$n" && jupyter nbconvert --to notebook --execute --inplace --ExecutePreprocessor.timeout=300 "$file")
+          done
+      - name: Численные результаты
+        shell: python
+        run: |
+          import json
+          from pathlib import Path
+          for n in (5, 6, 7, 8, 9):
+              print(f"Lab{n}")
+              cells = json.loads(Path(f"Lab{n}/Solution.ipynb").read_text())["cells"]
+              for cell in cells:
+                  for output in cell.get("outputs", []):
+                      value = output.get("text", output.get("data", {}).get("text/plain", ""))
+                      print("".join(value))
+      - uses: actions/upload-artifact@v4
+        with:
+          name: executed-notebooks
+          path: |
+            Lab*/Solution.ipynb
+            Lab*/Лабораторная_работа_*.ipynb

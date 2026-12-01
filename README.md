@@ -1,15 +1,26 @@
-# Basics-of-AI
+# Основы систем искусственного интеллекта
 
-## Лабораторные работы
+Девять лабораторных на Python. В каждой папке лежит Jupyter-ноутбук с решением. В работах 1–6 и 8 есть проверки из заданий. В работах 7 и 9 модель проверяется на отдельной тестовой выборке.
 
-| № | Тема                                          | Ссылка                                                         |
-| --- | --------------------------------------------- | -------------------------------------------------------------- |
-| 1 | Исследовательский анализ данных                                    | [Lab1](https://github.com/Beliberdeck/Basics-of-AI/blob/main/Lab1/README.md) |
-| 2 | Подготовка факторов                                                | [Lab2](https://github.com/Beliberdeck/Basics-of-AI/blob/main/Lab2/README.md) |
-| 3 | Выбор и создание модели                                            | [Lab3](https://github.com/Beliberdeck/Basics-of-AI/blob/main/Lab3/README.md) |
-| 4 | Оценка качества модели                                          | [Lab4](https://github.com/Beliberdeck/Basics-of-AI/blob/main/Lab4/README.md) |
-| 5 | Подбор оптимальных параметров модели                                          | [Lab5](https://github.com/Beliberdeck/Basics-of-AI/blob/main/Lab5/README.md) |
-| 6 | Задача регрессии. Линейная регрессия | [Lab6](https://github.com/Beliberdeck/Basics-of-AI/blob/main/Lab6/README.md) |
-| 7 | Предсказание оценки ученика в году | [Lab7](https://github.com/Beliberdeck/Basics-of-AI/blob/main/Lab7/README.md) |
-| 8 | Линейная классификация. Логистическая регрессия | [Lab8](https://github.com/Beliberdeck/Basics-of-AI/blob/main/Lab8/README.md) |
-| 9 | Предсказание удовлетворённости полётом | [Lab9](https://github.com/Beliberdeck/Basics-of-AI/blob/main/Lab9/README.md) |
+| № | Тема | Решение |
+|---|------|---------|
+| 1 | [Исследовательский анализ данных](Lab1/README.md) | [Ноутбук](Lab1/Solution.ipynb) |
+| 2 | [Подготовка факторов](Lab2/README.md) | [Ноутбук](Lab2/Лабораторная_работа_2.ipynb) |
+| 3 | [Выбор и создание модели](Lab3/README.md) | [Ноутбук](Lab3/Лабораторная_работа_3.ipynb) |
+| 4 | [Оценка качества модели](Lab4/README.md) | [Ноутбук](Lab4/Лабораторная_работа_4.ipynb) |
+| 5 | [Подбор оптимальных параметров модели](Lab5/README.md) | [Ноутбук](Lab5/Solution.ipynb) |
+| 6 | [Задача регрессии. Линейная регрессия](Lab6/README.md) | [Ноутбук](Lab6/Solution.ipynb) |
+| 7 | [Предсказание оценки ученика в году](Lab7/README.md) | [Ноутбук](Lab7/Solution.ipynb) |
+| 8 | [Линейная классификация. Логистическая регрессия](Lab8/README.md) | [Ноутбук](Lab8/Solution.ipynb) |
+| 9 | [Предсказание удовлетворённости полётом](Lab9/README.md) | [Ноутбук](Lab9/Solution.ipynb) |
+
+## Запуск
+
+В корне скачанного репозитория выполните команды в окружении Python 3.11 или 3.12.
+
+```bash
+python -m pip install -r requirements.txt
+python -m jupyter lab
+```
+
+Откройте нужный ноутбук и выберите **Run → Run All Cells**. CSV читаются из папки соответствующей работы. Для первого запуска № 9 нужен интернет или локальная копия `data.csv`.
