@@ -1,11 +1,15 @@
-# Basics-of-AI
+# Основы систем искусственного интеллекта
 
-## Лабораторные работы
-
-| № | Тема                                          | Ссылка                                                         |
-| --- | --------------------------------------------- | -------------------------------------------------------------- |
-| 1 | Исследовательский анализ данных                                    | [Lab1](https://github.com/Beliberdeck/Basics-of-AI/blob/main/Lab1/README.md) |
-| 2 | Подготовка факторов                                                | [Lab2](https://github.com/Beliberdeck/Basics-of-AI/blob/main/Lab2/README.md) |
-| 3 | Выбор и создание модели                                            | [Lab3](https://github.com/Beliberdeck/Basics-of-AI/blob/main/Lab3/README.md) |
-| 4 | Оценка качества модели                                          | [Lab4](https://github.com/Beliberdeck/Basics-of-AI/blob/main/Lab4/README.md) |
-| 5 | Подбор оптимальных параметров модели                                          | [Lab5](https://github.com/Beliberdeck/Basics-of-AI/blob/main/Lab5/README.md) |
+| № | Тема | Решение |
+|---|------|---------|
+| 1 | [Исследовательский анализ данных](Lab1/README.md) | [Ноутбук](Lab1/Solution.ipynb) |
+| 2 | [Подготовка факторов](Lab2/README.md) | [Ноутбук](Lab2/Лабораторная_работа_2.ipynb) |
+| 3 | [Выбор и создание модели](Lab3/README.md) | [Ноутбук](Lab3/Лабораторная_работа_3.ipynb) |
+| 4 | [Оценка качества модели](Lab4/README.md) | [Ноутбук](Lab4/Лабораторная_работа_4.ipynb) |
+| 5 | [Подбор оптимальных параметров модели](Lab5/README.md) | [Ноутбук](Lab5/Solution.ipynb) |
+| 6 | [Задача регрессии. Линейная регрессия](Lab6/README.md) | [Ноутбук](Lab6/Solution.ipynb) |
+| 7 | [Предсказание оценки ученика в году](Lab7/README.md) | [Ноутбук](Lab7/Solution.ipynb) |
+| 8 | [Линейная классификация. Логистическая регрессия](Lab8/README.md) | [Ноутбук](Lab8/Solution.ipynb) |
+| 9 | [Предсказание удовлетворённости полётом](Lab9/README.md) | [Ноутбук](Lab9/Solution.ipynb) |
+| 10 | [Задача классификации. Дерево принятия решений](Lab10/README.md) | [Ноутбук](Lab10/Solution.ipynb) |
+| 11 | [Определение цифры на изображении](Lab11/README.md) | [Ноутбук](Lab11/Solution.ipynb) |
