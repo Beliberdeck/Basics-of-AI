@@ -20,17 +20,17 @@ jobs:
         shell: bash
         run: |
           set -euo pipefail
-          for n in {1..9}; do
+          for n in {1..11}; do
             file="Solution.ipynb"
             if [[ "$n" -ge 2 && "$n" -le 4 ]]; then file="Лабораторная_работа_${n}.ipynb"; fi
-            (cd "Lab$n" && jupyter nbconvert --to notebook --execute --inplace --ExecutePreprocessor.timeout=300 "$file")
+            (cd "Lab$n" && jupyter nbconvert --to notebook --execute --inplace --ExecutePreprocessor.timeout=600 "$file")
           done
       - name: Численные результаты
         shell: python
         run: |
           import json
           from pathlib import Path
-          for n in (5, 6, 7, 8, 9):
+          for n in (5, 6, 7, 8, 9, 10, 11):
               print(f"Lab{n}")
               cells = json.loads(Path(f"Lab{n}/Solution.ipynb").read_text())["cells"]
               for cell in cells:
