@@ -13,3 +13,4 @@
 | 9 | [Предсказание удовлетворённости полётом](Lab9/README.md) | [Ноутбук](Lab9/Solution.ipynb) |
 | 10 | [Задача классификации. Дерево принятия решений](Lab10/README.md) | [Ноутбук](Lab10/Solution.ipynb) |
 | 11 | [Определение цифры на изображении](Lab11/README.md) | [Ноутбук](Lab11/Solution.ipynb) |
+| 12 | [Работа с нейронными сетями в PyTorch](Lab12/README.md) | [Ноутбук](Lab12/Solution.ipynb) |
