@@ -24,7 +24,8 @@ jobs:
           for n in {1..12}; do
             file="Solution.ipynb"
             if [[ "$n" -ge 2 && "$n" -le 4 ]]; then file="Лабораторная_работа_${n}.ipynb"; fi
-            (cd "Lab$n" && jupyter nbconvert --to notebook --execute --inplace --ExecutePreprocessor.timeout=600 "$file")
+            folder=$(printf 'Lab%02d' "$n")
+            (cd "$folder" && jupyter nbconvert --to notebook --execute --inplace --ExecutePreprocessor.timeout=600 "$file")
           done
       - name: Численные результаты
         shell: python
@@ -32,8 +33,8 @@ jobs:
           import json
           from pathlib import Path
           for n in (5, 6, 7, 8, 9, 10, 11, 12):
-              print(f"Lab{n}")
-              cells = json.loads(Path(f"Lab{n}/Solution.ipynb").read_text())["cells"]
+              print(f"Lab{n:02d}")
+              cells = json.loads(Path(f"Lab{n:02d}/Solution.ipynb").read_text())["cells"]
               for cell in cells:
                   for output in cell.get("outputs", []):
                       value = output.get("text", output.get("data", {}).get("text/plain", ""))
